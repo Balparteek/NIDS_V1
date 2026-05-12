@@ -1,0 +1,32 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.env
+venv/
+env/
+
+# Notebook state
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated reports and logs
+predictions_log.csv
+class_distribution.png
+
+# Generated preprocessing / model artifacts
+processed/
+*.pkl
+*.npy
+
+# Raw capture and dataset files are typically too large for GitHub
+dataset/
+*.pcap
+*.pcapng
